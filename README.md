@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Abstract monochrome dither waves"/>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-wave-light.gif"/>
+    <img src="./assets/profile-wave-dark.gif" width="100%" alt="Animated monochrome dither waves"/>
+  </picture>
 </p>
 
 <h1 align="center">Hi 👋, I'm Hapis</h1>
