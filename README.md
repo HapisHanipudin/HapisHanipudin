@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="100%" alt="Abstract monochrome dither waves"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Hapis</h1>
 <p align="center">
   <strong>Product Management | Full-Stack Developer | Aspiring Cloud Engineer</strong><br>
